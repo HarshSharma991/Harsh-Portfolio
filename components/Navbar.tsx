@@ -100,7 +100,9 @@ export default function Navbar() {
             {/* CTA */}
             <div className="hidden md:flex items-center">
               <a
-                href="mailto:sharmaharsh9810@gmail.com"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=sharmaharsh9810@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="flex items-center gap-2 px-4 py-2 rounded-full bg-[#21150F] hover:bg-[#3F291D] text-[#FBF8F3] text-sm font-semibold transition-colors shadow-sm"
               >
                 <Mail className="w-3.5 h-3.5" />
@@ -150,7 +152,9 @@ export default function Navbar() {
               </div>
               <div className="mt-3 pt-3 border-t border-[#DDD1C2]">
                 <a
-                  href="mailto:sharmaharsh9810@gmail.com"
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=sharmaharsh9810@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 w-full py-2.5 rounded-full bg-[#2C1E16] text-[#F6F1E9] font-medium text-sm"
                 >
                   <Mail className="w-4 h-4" /> Hire Me

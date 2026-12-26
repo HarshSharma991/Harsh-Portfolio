@@ -9,7 +9,7 @@ const contacts = [
     icon: <Mail className="w-4 h-4" />,
     label: "Email",
     value: "sharmaharsh9810@gmail.com",
-    href: "mailto:sharmaharsh9810@gmail.com",
+    href: "https://mail.google.com/mail/?view=cm&fs=1&to=sharmaharsh9810@gmail.com",
   },
   {
     icon: <Phone className="w-4 h-4" />,
@@ -61,7 +61,9 @@ export default function ContactSection() {
             </p>
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <a
-                href="mailto:sharmaharsh9810@gmail.com"
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=sharmaharsh9810@gmail.com"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-full bg-[#21150F] hover:bg-[#3F291D] text-[#FBF8F3] text-sm font-semibold transition-colors shadow-sm"
               >
                 <Mail className="w-4 h-4" />

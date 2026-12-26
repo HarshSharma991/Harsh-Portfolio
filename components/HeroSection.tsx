@@ -126,7 +126,9 @@ export default function HeroSection() {
                   <LinkedInIcon className="w-[17px] h-[17px]" />
                 </a>
                 <a
-                  href="mailto:sharmaharsh9810@gmail.com"
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=sharmaharsh9810@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-2 rounded-full text-[#433227] hover:text-[#21150F] hover:bg-[#EBE1D3] transition-colors"
                   aria-label="Email"
                   title="Email"
